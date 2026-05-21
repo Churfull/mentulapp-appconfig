@@ -1,17 +1,17 @@
 {
   "min_version_code": 1,
-  "latest_version_code": 4,
-  "latest_version_name": "1.3.0-beta",
+  "latest_version_code": 5,
+  "latest_version_name": "1.4.0-beta",
   "force_update": false,
   "app_enabled": true,
-  "update_url": "https://drive.google.com/uc?export=download&id=1wRIzTbXd96qu9KHxOP4hpiqNBVHw0EWA",
+  "update_url": "https://drive.google.com/uc?export=download&id=1p-Rhcep106WD8DYyUNcpJ0wAiLncZr1A",
   "message_es": "Hay una nueva versión disponible. Por favor actualiza.",
   "message_force_es": "Esta versión ya no es compatible. Debes actualizar para continuar.",
   "message_disabled_es": "La beta ha finalizado. Gracias por participar.",
   "show_whats_new": true,
   "whats_new_es": [
-    "⚡ Juega cualquier mapa con cualquier variante",
-    "🎨 Mapas Custome ahora seleccionables",
-    "🌍 + de 100 mapas jugables"
-  ]
+    "🎨 Nuevo selector de temas: Elige entre el clásico y el nuevo Tema Tipo Halo",
+    "🔤 Interfaz renovada con fuentes más limpias, sobrias y profesionales",
+    "💬 Corrección de bugs con una lógica de mensajes automáticos"
+]
 }
