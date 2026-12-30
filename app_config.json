@@ -1,16 +1,16 @@
 {
-  "min_version_code": 1,
-  "latest_version_code": 8,
-  "latest_version_name": "1.6.1",
+  "min_version_code": 8,
+  "latest_version_code": 9,
+  "latest_version_name": "1.6.2",
   "force_update": false,
   "app_enabled": true,
-  "update_url": "https://drive.google.com/uc?export=download&id=1QQZnEj-yWL9KYZCyD1BEHxD896bBiXLo",
+  "update_url": "https://drive.google.com/uc?export=download&id=1yIgOS28ErahKTzW6SrH5OUWaqOkNCe6A",
   "message_es": "Hay una nueva versión disponible. Por favor actualiza.",
   "message_force_es": "Esta versión ya no es compatible. Debes actualizar para continuar.",
   "message_disabled_es": "La beta ha finalizado. Gracias por participar.",
   "show_whats_new": true,
   "whats_new_es": [
-    "🛡️ Nuevo botón 'Forzar AntiMacros' en el menú Extras para partidas 100% limpias",
-    "🚫 Expulsión automática de jugadores presentes en el servidor que no tengan el programa activo"
+    "🛡️ Se corrigió la selección de custome maps que impedia seleccionar mapa en playlist multivariante",
+    "🚫 Otras mejoras aplicadas"
 ]
 }
